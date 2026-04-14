@@ -10,7 +10,7 @@ crate-type = ["cdylib"]
 randomizer = { git = "https://github.com/vimaster/z17-randomizer", branch = "master" }
 albw = { git = "https://github.com/vimaster/z17-randomizer", branch = "master" }
 getrandom = { version = "0.2", features = ["js"] }
-rand = { version = "0.8.3", features = ["std_rng"] }
+rand = { version = "0.9.3", features = ["std_rng"] }
 wasm-bindgen = "0.2"
 js-sys = "0.3.60"
 serde = "1.0.152"
